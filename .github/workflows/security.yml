@@ -1,0 +1,29 @@
+name: Security
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "0 6 * * 1"
+
+jobs:
+  dependency-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install pip-audit
+        run: pip install pip-audit
+      - name: Install project dependencies
+        run: pip install -e .
+      - name: Audit dependencies
+        run: pip-audit || true  # non-blocking: report findings without failing the build
+      - name: Check for accidental secrets
+        run: |
+          if grep -rEn "(AKIA[0-9A-Z]{16}|-----BEGIN [A-Z]+ PRIVATE KEY-----)" --include="*.py" .; then
+            echo "Potential secret detected!"; exit 1;
+          fi
