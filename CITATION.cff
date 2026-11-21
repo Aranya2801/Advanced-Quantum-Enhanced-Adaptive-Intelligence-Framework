@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Advanced Quantum-Enhanced Adaptive Intelligence Framework"
+abstract: >
+  A research-grade, locally-runnable platform for smart-building energy
+  forecasting, anomaly detection, quantum-vs-classical optimization, and
+  adaptive decision support, built with an explicit no-fabricated-results
+  engineering policy.
+authors:
+  - name: "AQIAF Project Contributors"
+version: 0.1.0
+date-released: "2026-08-11"
+license: Apache-2.0
+repository-code: "https://github.com/<your-username>/advanced-quantum-enhanced-adaptive-intelligence-framework"
+keywords:
+  - machine-learning
+  - quantum-machine-learning
+  - mlops
+  - time-series-forecasting
+  - anomaly-detection
+  - reinforcement-learning
+  - explainable-ai
