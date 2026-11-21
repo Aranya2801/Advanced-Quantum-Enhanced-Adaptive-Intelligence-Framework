@@ -1,0 +1,16 @@
+# Quantum backend configuration. "default.qubit" is PennyLane's local
+# statevector simulator and requires no credentials — this is what every
+# result in docs/research/quantum_experiments.md was run on.
+backend: default.qubit
+n_qubits: 4
+vqc:
+  n_layers: 2
+  n_epochs: 25
+  learning_rate: 0.3
+qaoa:
+  p_layers: 2
+  n_steps: 40
+  learning_rate: 0.2
+# To use a real cloud quantum backend instead:
+#   backend: <provider-specific device name>
+#   api_key: set QUANTUM_API_KEY in .env — never hardcode it here

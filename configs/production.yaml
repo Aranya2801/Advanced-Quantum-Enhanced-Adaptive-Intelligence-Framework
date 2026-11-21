@@ -1,0 +1,16 @@
+environment: production
+random_seed: 42
+data:
+  n_days: 540
+  freq_minutes: 60
+forecast:
+  horizon_hours: 24
+anomaly:
+  contamination: 0.03
+quantum:
+  backend: default.qubit   # swap for a real backend name if/when cloud quantum access is configured
+  n_qubits: 4
+mlflow:
+  tracking_uri: sqlite:///mlruns.db  # swap for a hosted MLflow server URI in real production
+api:
+  require_auth: true   # not yet implemented — see SECURITY.md

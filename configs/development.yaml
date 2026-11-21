@@ -1,0 +1,14 @@
+environment: development
+random_seed: 42
+data:
+  n_days: 540
+  freq_minutes: 60
+forecast:
+  horizon_hours: 24
+anomaly:
+  contamination: 0.03
+quantum:
+  backend: default.qubit
+  n_qubits: 4
+mlflow:
+  tracking_uri: sqlite:///mlruns.db
