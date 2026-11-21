@@ -1,0 +1,26 @@
+[
+  {
+    "scenario": "regime_shift",
+    "load_multiplier": 1.4,
+    "reference_mape_pct": 8.306,
+    "monitor_mape_pct": 27.114,
+    "drift_psi": 6.5838,
+    "drift_severity": "HIGH",
+    "retrain_triggered": true,
+    "production_holdout_mae": 32.247,
+    "candidate_holdout_mae": 23.492,
+    "promoted": true,
+    "outcome": "candidate promoted (beat production on untouched holdout)"
+  },
+  {
+    "scenario": "control_no_shift",
+    "load_multiplier": 1.0,
+    "reference_mape_pct": 8.306,
+    "monitor_mape_pct": 10.274,
+    "drift_psi": 5.2402,
+    "drift_severity": "HIGH",
+    "retrain_triggered": false,
+    "production_holdout_mae": 5.144,
+    "outcome": "no retrain (no sufficient evidence) - production kept"
+  }
+]

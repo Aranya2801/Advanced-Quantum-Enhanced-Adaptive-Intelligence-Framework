@@ -1,0 +1,13 @@
+{
+  "data_quality_score": 1.0,
+  "drift": {
+    "psi": 0.3186,
+    "ks_statistic": 0.2332,
+    "ks_p_value": 0.0,
+    "drift_detected": true,
+    "severity": "HIGH"
+  },
+  "recent_mape": 9.696919542236664,
+  "prediction_latency_ms": 1.472332999981063,
+  "n_rows_monitored": 6480
+}

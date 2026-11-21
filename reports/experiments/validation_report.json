@@ -1,0 +1,19 @@
+{
+  "schema_ok": true,
+  "missing_pct": {
+    "timestamp": 0.0,
+    "load_kw": 0.0,
+    "temperature_c": 0.0,
+    "occupancy_ratio": 0.0,
+    "is_holiday": 0.0,
+    "day_of_week": 0.0,
+    "is_anomaly": 0.0,
+    "anomaly_type": 0.0
+  },
+  "n_duplicates": 0,
+  "n_outliers": 0,
+  "timestamp_monotonic": true,
+  "timestamp_gaps": 0,
+  "quality_score": 1.0,
+  "issues": []
+}

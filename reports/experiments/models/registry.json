@@ -1,0 +1,16 @@
+{
+  "models": [
+    {
+      "name": "forecast_xgboost",
+      "version": "1",
+      "stage": "production",
+      "metrics": {
+        "mae": 4.942891606771247,
+        "rmse": 8.44499198939442,
+        "mape": 8.046987173138682
+      },
+      "artifact_path": "forecast_xgboost_v1.joblib",
+      "registered_at": "2026-08-11T07:50:06.978787+00:00"
+    }
+  ]
+}

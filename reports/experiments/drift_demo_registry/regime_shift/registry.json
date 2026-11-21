@@ -1,0 +1,24 @@
+{
+  "models": [
+    {
+      "name": "demo",
+      "version": "1",
+      "stage": "archived",
+      "metrics": {
+        "mae": 32.246849682918494
+      },
+      "artifact_path": "demo_v1.joblib",
+      "registered_at": "2026-11-21T06:53:34.500913+00:00"
+    },
+    {
+      "name": "demo",
+      "version": "2",
+      "stage": "production",
+      "metrics": {
+        "mae": 23.492032449418218
+      },
+      "artifact_path": "demo_v2.joblib",
+      "registered_at": "2026-11-21T06:53:34.505049+00:00"
+    }
+  ]
+}

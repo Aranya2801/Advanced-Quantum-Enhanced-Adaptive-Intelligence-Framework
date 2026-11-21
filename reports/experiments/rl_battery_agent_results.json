@@ -1,0 +1,194 @@
+{
+  "n_train_days": 40,
+  "n_eval_days": 30,
+  "training_seconds": 3.39,
+  "n_episodes": 2000,
+  "final_50ep_avg_reward": -405.3169153236912,
+  "mean_savings_pct": 0.101,
+  "std_savings_pct": 0.9,
+  "pct_days_with_positive_savings": 56.7,
+  "worst_day_savings_pct": -2.152,
+  "best_day_savings_pct": 1.833,
+  "per_day_results": [
+    {
+      "date": "2024-12-01",
+      "rl_cost": 364.4119209985434,
+      "no_battery_cost": 367.8153368823463,
+      "savings_pct": 0.925
+    },
+    {
+      "date": "2024-05-30",
+      "rl_cost": 207.3744130694956,
+      "no_battery_cost": 206.70286922873225,
+      "savings_pct": -0.325
+    },
+    {
+      "date": "2025-03-05",
+      "rl_cost": 512.7260837474831,
+      "no_battery_cost": 515.6682768068856,
+      "savings_pct": 0.571
+    },
+    {
+      "date": "2024-07-17",
+      "rl_cost": 216.66792629132334,
+      "no_battery_cost": 219.28770890763735,
+      "savings_pct": 1.195
+    },
+    {
+      "date": "2024-12-25",
+      "rl_cost": 273.1815715147187,
+      "no_battery_cost": 273.00598932156277,
+      "savings_pct": -0.064
+    },
+    {
+      "date": "2025-06-21",
+      "rl_cost": 107.00747851792794,
+      "no_battery_cost": 104.83600632603425,
+      "savings_pct": -2.071
+    },
+    {
+      "date": "2024-04-16",
+      "rl_cost": 289.11277634659484,
+      "no_battery_cost": 288.1938659017565,
+      "savings_pct": -0.319
+    },
+    {
+      "date": "2025-03-03",
+      "rl_cost": 460.2403385459094,
+      "no_battery_cost": 460.6632648270419,
+      "savings_pct": 0.092
+    },
+    {
+      "date": "2024-03-15",
+      "rl_cost": 437.3103888032813,
+      "no_battery_cost": 437.13137412492233,
+      "savings_pct": -0.041
+    },
+    {
+      "date": "2025-03-08",
+      "rl_cost": 244.57895000137455,
+      "no_battery_cost": 248.0791275289238,
+      "savings_pct": 1.411
+    },
+    {
+      "date": "2024-12-26",
+      "rl_cost": 641.7672727073086,
+      "no_battery_cost": 646.3748250431196,
+      "savings_pct": 0.713
+    },
+    {
+      "date": "2025-02-02",
+      "rl_cost": 355.0327002426786,
+      "no_battery_cost": 356.5301783949414,
+      "savings_pct": 0.42
+    },
+    {
+      "date": "2025-04-25",
+      "rl_cost": 210.52784461149915,
+      "no_battery_cost": 212.67147838140852,
+      "savings_pct": 1.008
+    },
+    {
+      "date": "2025-02-27",
+      "rl_cost": 515.7892152734794,
+      "no_battery_cost": 520.3856611386575,
+      "savings_pct": 0.883
+    },
+    {
+      "date": "2024-05-05",
+      "rl_cost": 79.9688953074393,
+      "no_battery_cost": 78.28448511192565,
+      "savings_pct": -2.152
+    },
+    {
+      "date": "2024-02-21",
+      "rl_cost": 571.2152138440076,
+      "no_battery_cost": 572.9674634698556,
+      "savings_pct": 0.306
+    },
+    {
+      "date": "2025-06-19",
+      "rl_cost": 243.46400807803417,
+      "no_battery_cost": 243.3843688089903,
+      "savings_pct": -0.033
+    },
+    {
+      "date": "2024-01-04",
+      "rl_cost": 711.1585594058041,
+      "no_battery_cost": 712.9814554533165,
+      "savings_pct": 0.256
+    },
+    {
+      "date": "2024-12-23",
+      "rl_cost": 762.5099519816207,
+      "no_battery_cost": 762.1116747237663,
+      "savings_pct": -0.052
+    },
+    {
+      "date": "2024-08-07",
+      "rl_cost": 218.57031652040166,
+      "no_battery_cost": 215.66018158974,
+      "savings_pct": -1.349
+    },
+    {
+      "date": "2024-11-17",
+      "rl_cost": 359.0126268324921,
+      "no_battery_cost": 360.2856981998497,
+      "savings_pct": 0.353
+    },
+    {
+      "date": "2024-03-23",
+      "rl_cost": 178.15652272663894,
+      "no_battery_cost": 181.482478930943,
+      "savings_pct": 1.833
+    },
+    {
+      "date": "2024-12-05",
+      "rl_cost": 666.1699682191758,
+      "no_battery_cost": 667.4875796984818,
+      "savings_pct": 0.197
+    },
+    {
+      "date": "2025-03-17",
+      "rl_cost": 375.4312239239588,
+      "no_battery_cost": 375.40400158993685,
+      "savings_pct": -0.007
+    },
+    {
+      "date": "2025-02-24",
+      "rl_cost": 589.7215966962623,
+      "no_battery_cost": 589.8274532488713,
+      "savings_pct": 0.018
+    },
+    {
+      "date": "2024-08-11",
+      "rl_cost": 101.95539201815124,
+      "no_battery_cost": 102.41445407014494,
+      "savings_pct": 0.448
+    },
+    {
+      "date": "2025-04-17",
+      "rl_cost": 243.76770239617554,
+      "no_battery_cost": 241.82824165861666,
+      "savings_pct": -0.802
+    },
+    {
+      "date": "2024-09-09",
+      "rl_cost": 346.3286475328927,
+      "no_battery_cost": 349.77826742627735,
+      "savings_pct": 0.986
+    },
+    {
+      "date": "2024-06-08",
+      "rl_cost": 80.50064386136881,
+      "no_battery_cost": 79.77126517148722,
+      "savings_pct": -0.914
+    },
+    {
+      "date": "2025-03-19",
+      "rl_cost": 366.34045003239265,
+      "no_battery_cost": 364.69809654186116,
+      "savings_pct": -0.45
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "date": "2025-03-14",
+  "window_hours": 8,
+  "prices": [
+    0.16398100579208724,
+    0.12045807151472432,
+    0.13305974578856122,
+    0.1331186933293432,
+    0.41999999999836257,
+    0.3363992877160059,
+    0.39331805063607406,
+    0.11983584747313673
+  ],
+  "base_load": [
+    78.626,
+    52.046,
+    59.742,
+    59.778,
+    234.98,
+    183.924,
+    218.685,
+    51.666
+  ],
+  "brute_force_optimal": {
+    "cost": 282.60256692168133,
+    "actions": [
+      "discharge",
+      "charge",
+      "charge",
+      "charge",
+      "discharge",
+      "discharge",
+      "discharge",
+      "discharge"
+    ],
+    "runtime_seconds": 0.0011911280000020952
+  },
+  "classical_greedy": {
+    "cost": 287.4738361359041,
+    "actions": [
+      "charge",
+      "charge",
+      "charge",
+      "charge",
+      "discharge",
+      "charge",
+      "discharge",
+      "charge"
+    ],
+    "runtime_seconds": 0.00015402699999356173
+  },
+  "qaoa": {
+    "cost": 282.60256692168133,
+    "actions": [
+      "discharge",
+      "charge",
+      "charge",
+      "charge",
+      "discharge",
+      "discharge",
+      "discharge",
+      "discharge"
+    ],
+    "runtime_seconds": 0.9357398270000061,
+    "matches_optimum": true
+  },
+  "qaoa_optimality_gap_pct": 0.0,
+  "greedy_optimality_gap_pct": 1.724
+}

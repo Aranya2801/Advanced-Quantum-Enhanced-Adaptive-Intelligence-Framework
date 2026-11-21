@@ -1,0 +1,26 @@
+{
+  "prediction": 22.226,
+  "base_value": 57.361,
+  "top_contributors": [
+    {
+      "feature": "load_kw_rollmean_3",
+      "shap_value": -10.7718
+    },
+    {
+      "feature": "load_kw_lag_1",
+      "shap_value": -8.9316
+    },
+    {
+      "feature": "temperature_c",
+      "shap_value": -7.9741
+    },
+    {
+      "feature": "heating_degree",
+      "shap_value": -7.3522
+    },
+    {
+      "feature": "load_kw_lag_168",
+      "shap_value": -2.9548
+    }
+  ]
+}

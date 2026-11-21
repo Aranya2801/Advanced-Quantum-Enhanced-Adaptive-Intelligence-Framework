@@ -1,0 +1,8 @@
+{
+  "target_coverage": 0.9,
+  "empirical_coverage": 0.9677,
+  "mean_interval_width_kw": 28.564,
+  "median_forecast_mae_kw": 2.675,
+  "n_test_points": 1919,
+  "train_seconds": 5.38
+}

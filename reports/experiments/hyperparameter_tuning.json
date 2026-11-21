@@ -1,0 +1,27 @@
+{
+  "search_seconds": 276.33,
+  "n_candidates_evaluated": 25,
+  "cv_splits": 4,
+  "best_params": {
+    "subsample": 0.9,
+    "reg_lambda": 5.0,
+    "reg_alpha": 0.1,
+    "n_estimators": 400,
+    "min_child_weight": 5,
+    "max_depth": 3,
+    "learning_rate": 0.08,
+    "colsample_bytree": 0.7
+  },
+  "holdout_size": 1918,
+  "tuned": {
+    "mae": 2.7986,
+    "rmse": 5.3318,
+    "mape": 8.9153
+  },
+  "default": {
+    "mae": 2.5996,
+    "rmse": 5.1593,
+    "mape": 8.3421
+  },
+  "improvement_pct_mae": -7.657
+}

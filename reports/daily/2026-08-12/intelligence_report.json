@@ -1,0 +1,58 @@
+{
+  "date": "2026-08-12",
+  "system_status": "DEGRADED",
+  "data_quality_pct": 100.0,
+  "data_drift_severity": "HIGH",
+  "prediction": {
+    "expected_value_kw": 22.226
+  },
+  "forecast_next_24h_kw": [
+    20.17,
+    22.502,
+    20.378,
+    34.18,
+    21.032,
+    21.066,
+    21.003,
+    20.965,
+    29.541,
+    37.414,
+    53.367,
+    52.104,
+    41.182,
+    59.245,
+    60.905,
+    66.722,
+    59.403,
+    71.406,
+    53.72,
+    27.171,
+    35.733,
+    23.007,
+    22.311,
+    22.226
+  ],
+  "anomaly_status": {
+    "high_severity_last_24h": 0,
+    "latest_anomaly_score": 0.1387
+  },
+  "risk_score": 0.597,
+  "risk_band": "HIGH",
+  "risk_components": {
+    "anomaly_component": 0.1387,
+    "uncertainty_component": 1.0,
+    "drift_component": 0.6372,
+    "reliability_penalty": 0.8553
+  },
+  "model": {
+    "name": "forecast_xgboost",
+    "version": "1"
+  },
+  "model_confidence_pct": 57.23,
+  "recent_mape_pct": 8.55,
+  "recommended_actions": [
+    "Escalate to facilities/operations for manual review before acting on this forecast.",
+    "Schedule model retraining evaluation \u2014 recent data distribution has shifted."
+  ],
+  "retraining_required": false
+}

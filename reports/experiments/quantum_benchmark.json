@@ -1,0 +1,29 @@
+[
+  {
+    "model":"classical_svm_rbf",
+    "accuracy":0.9948559671,
+    "f1":0.0,
+    "roc_auc":0.8929291624,
+    "train_seconds":5.895990817,
+    "predict_seconds":0.365890472,
+    "n_params":3359
+  },
+  {
+    "model":"classical_logistic_regression",
+    "accuracy":0.8827160494,
+    "f1":0.0539419087,
+    "roc_auc":0.8360005171,
+    "train_seconds":0.028169857,
+    "predict_seconds":0.001050035,
+    "n_params":5
+  },
+  {
+    "model":"quantum_vqc_default_qubit",
+    "accuracy":0.9907407407,
+    "f1":0.1818181818,
+    "roc_auc":0.8389607032,
+    "train_seconds":147.430476038,
+    "predict_seconds":17.98873243,
+    "n_params":8
+  }
+]
