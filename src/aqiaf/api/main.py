@@ -75,7 +75,17 @@ def _load_state():
         )
     df = pd.read_parquet(data_path)
     model_path = get_production_model_path("forecast_xgboost")
-    model = joblib.load(model_path) if model_path else None
+    model = None
+    if model_path and Path(model_path).exists():
+        model = joblib.load(model_path)
+    elif model_path:
+        # registry.json is committed but *.joblib artifacts are gitignored, so a
+        # fresh clone has a production entry with no file behind it. Treat that
+        # the same as "no model" (503 on model routes) instead of crashing.
+        logger.warning(
+            "Production model %s is registered but missing on disk; run pipelines/train.py.",
+            model_path,
+        )
     _STATE["df"] = df
     _STATE["model"] = model
     _STATE["metrics_path"] = SETTINGS.paths.experiments / "forecast_benchmark.json"

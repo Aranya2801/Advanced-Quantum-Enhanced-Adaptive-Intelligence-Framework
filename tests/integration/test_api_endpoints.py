@@ -1,8 +1,9 @@
 """Integration tests that actually hit the FastAPI app via TestClient — not
-just an import check. Requires a real dataset + registered production model
-(run `make ingest && make train && make evaluate` first; these tests are
-skipped gracefully if artifacts aren't present, rather than failing with a
-confusing error).
+just an import check. Requires the dataset (skipped if it is absent; run
+`make ingest`). If the production model from `make train` is not on disk
+(e.g. a fresh clone or CI, since *.joblib files are gitignored), a small
+XGBoost model is trained on the same dataset into a temp directory and the
+API is pointed at it. The repo's registry.json is never modified.
 """
 
 import dataclasses
@@ -11,15 +12,45 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 
+import joblib
+import pandas as pd
 import pytest
 from fastapi.testclient import TestClient
 
 from aqiaf.config.settings import SETTINGS
+from aqiaf.mlops.registry import get_production_model_path
 
 DATA_PATH = SETTINGS.paths.data_raw / "building_energy_synthetic.parquet"
 pytestmark = pytest.mark.skipif(
     not DATA_PATH.exists(), reason="dataset not present — run `make ingest` first"
 )
+
+
+@pytest.fixture(scope="module", autouse=True)
+def _production_model(tmp_path_factory):
+    import aqiaf.api.main as api_main
+
+    registered = get_production_model_path("forecast_xgboost")
+    if registered and Path(registered).exists():
+        api_main._STATE.clear()
+        yield
+        api_main._STATE.clear()
+        return
+
+    from aqiaf.features.engineer import build_feature_frame, feature_columns
+    from aqiaf.forecasting.models import train_production_model
+
+    feat = build_feature_frame(pd.read_parquet(DATA_PATH))
+    cols = feature_columns(feat)
+    model = train_production_model(feat[cols], feat["load_kw"])
+    model_path = tmp_path_factory.mktemp("models") / "forecast_xgboost_test.joblib"
+    joblib.dump(model, model_path)
+
+    with pytest.MonkeyPatch.context() as mp:
+        mp.setattr(api_main, "get_production_model_path", lambda name: str(model_path))
+        api_main._STATE.clear()
+        yield
+        api_main._STATE.clear()
 
 
 @pytest.fixture()
@@ -137,3 +168,16 @@ def test_feedback_persists_to_sqlite(client):
     assert rows and rows[0]["was_anomaly_correct"] == 1
     assert client.get("/feedback/summary").json()["n_feedback"] == 1
     assert client.get("/history/nonsense").status_code == 404
+
+
+def test_missing_model_artifact_returns_503_not_crash(client, monkeypatch, tmp_path):
+    import aqiaf.api.main as api_main
+
+    missing = tmp_path / "forecast_xgboost_v1.joblib"
+    monkeypatch.setattr(api_main, "get_production_model_path", lambda name: str(missing))
+    api_main._STATE.clear()
+    try:
+        resp = client.get("/forecast")
+        assert resp.status_code == 503
+    finally:
+        api_main._STATE.clear()
